@@ -2,7 +2,7 @@ Welcome to the codetuts.vn wiki!
 
 
 
-
+```
 
 const demo = new Promise(function (resolve, reject) {
 
@@ -24,3 +24,4 @@ demo.then(
         console.log("em da thi truot . thi lai vao tuan sau : "  + t);
     }
 );
+```
